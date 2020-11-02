@@ -17,7 +17,7 @@
 <li class="toclevel-1"><a href="#Cooking_Recipes"><span class="tocnumber">1</span> <span class="toctext">Cooking Recipes</span></a>
 <ul>
 <li class="toclevel-2 tocsection-1"><a href="#Basics"><span class="tocnumber">1.1</span> <span class="toctext">Basics</span></a></li>
-<li class="toclevel-2 tocsection-2"><a href="#Burgers_.26_Sandwiches"><span class="tocnumber">1.2</span> <span class="toctext">Burgers &amp; Sandwiches</span></a></li>
+<li class="toclevel-2 tocsection-2"><a href="#Burgers_.26_Sandwiches"><span class="tocnumber">1.2</span> <span class="toctext">Burgers and Sandwiches</span></a></li>
 <li class="toclevel-2 tocsection-3"><a href="#Cakes"><span class="tocnumber">1.3</span> <span class="toctext">Cakes</span></a></li>
 <li class="toclevel-2 tocsection-4"><a href="#Cereals"><span class="tocnumber">1.4</span> <span class="toctext">Cereals</span></a></li>
 <li class="toclevel-2 tocsection-5"><a href="#Desserts_.26_Sweets"><span class="tocnumber">1.5</span> <span class="toctext">Desserts &amp; Sweets</span></a></li>
@@ -360,7 +360,7 @@ Reagents which have <b>other, non-deadly effects</b>--like intoxication, sleepin
 <td>Bland
 </td></tr>
 </tbody></table>
-<h3><span id="Burgers_&amp;_Sandwiches"></span><span class="mw-headline" id="Burgers_.26_Sandwiches">Burgers &amp; Sandwiches</span></h3>
+<h3><span id="Burgers_&amp;_Sandwiches"></span><span class="mw-headline" id="Burgers_.26_Sandwiches">Burgers and Sandwiches</span></h3>
 <span id="Brain_Burger"></span><table class="wikitable sortable" style="width:70%; text-align:left; border: 3px solid black; cellspacing=0; cellpadding=2; background-color:white;">
 <tbody><tr>
 <th scope="col" style="width:5%; background-color:black;">Icon
