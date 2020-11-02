@@ -1,9 +1,3 @@
-<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-List_of_Cooking_Recipes_ErisEn rootpage-List_of_Cooking_Recipes_ErisEn skin-darkvector action-view">		<div id="mw-page-base" class="noprint"></div>
-		<div id="mw-head-base" class="noprint"></div>
-		<div id="content" class="mw-body" role="main">
-			<a id="top"></a>
-
-						<div class="mw-indicators mw-body-content">
 </div>
 			<h1 id="firstHeading" class="firstHeading" lang="en">List of Cooking Recipes ErisEn</h1>
 									<div id="bodyContent" class="mw-body-content">
